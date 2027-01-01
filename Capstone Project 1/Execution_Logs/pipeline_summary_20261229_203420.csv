@@ -1,0 +1,46 @@
+notebook,status,execution_seconds,output
+SecureCode_EDA.ipynb,SUCCESS,16.88,C:\Users\Durgesh\Downloads\Scripts-20261212T150928Z-1-002\Scripts\Babji Srinivasan (Feb - July)\Capstone-Copy1\Executed_Notebooks\SecureCode_EDA_executed.ipynb
+SecureCore_PreProcessing.ipynb,SUCCESS,22.52,C:\Users\Durgesh\Downloads\Scripts-20261212T150928Z-1-002\Scripts\Babji Srinivasan (Feb - July)\Capstone-Copy1\Executed_Notebooks\SecureCore_PreProcessing_executed.ipynb
+SecureCore_FeatureEng.ipynb,SUCCESS,29.2,C:\Users\Durgesh\Downloads\Scripts-20261212T150928Z-1-002\Scripts\Babji Srinivasan (Feb - July)\Capstone-Copy1\Executed_Notebooks\SecureCore_FeatureEng_executed.ipynb
+SecureCore_PCA.ipynb,SUCCESS,9.52,C:\Users\Durgesh\Downloads\Scripts-20261212T150928Z-1-002\Scripts\Babji Srinivasan (Feb - July)\Capstone-Copy1\Executed_Notebooks\SecureCore_PCA_executed.ipynb
+SecureCore_Kmeans.ipynb,SUCCESS,137.83,C:\Users\Durgesh\Downloads\Scripts-20261212T150928Z-1-002\Scripts\Babji Srinivasan (Feb - July)\Capstone-Copy1\Executed_Notebooks\SecureCore_Kmeans_executed.ipynb
+SecureCore_isolationForest.ipynb,SUCCESS,18.14,C:\Users\Durgesh\Downloads\Scripts-20261212T150928Z-1-002\Scripts\Babji Srinivasan (Feb - July)\Capstone-Copy1\Executed_Notebooks\SecureCore_isolationForest_executed.ipynb
+SecureCore_XGboost.ipynb,SUCCESS,33.19,C:\Users\Durgesh\Downloads\Scripts-20261212T150928Z-1-002\Scripts\Babji Srinivasan (Feb - July)\Capstone-Copy1\Executed_Notebooks\SecureCore_XGboost_executed.ipynb
+SecureCore_TuneXgBoost.ipynb,SUCCESS,282.67,C:\Users\Durgesh\Downloads\Scripts-20261212T150928Z-1-002\Scripts\Babji Srinivasan (Feb - July)\Capstone-Copy1\Executed_Notebooks\SecureCore_TuneXgBoost_executed.ipynb
+SecureCore_SHAP.ipynb,FAILED,,"An error occurred while executing the following cell:
+------------------
+import xgboost as xgb
+import numpy as np
+import pandas as pd
+import shap
+
+# Convert sample to numeric float32
+X_sample = np.asarray(X_sample, dtype=np.float32)
+
+# Get the underlying XGBoost booster
+booster = best_xgb_model.get_booster()
+
+# Create XGBoost data matrix
+dmatrix = xgb.DMatrix(X_sample)
+
+# Calculate native TreeSHAP contributions
+contributions = booster.predict(
+    dmatrix,
+    pred_contribs=True
+)
+
+print(""Contribution shape:"", contributions.shape)
+------------------
+
+
+[1;31m---------------------------------------------------------------------------[0m
+[1;31mNameError[0m                                 Traceback (most recent call last)
+Cell [1;32mIn[4], line 7[0m
+[0;32m      4[0m [38;5;28;01mimport[39;00m[38;5;250m [39m[38;5;21;01mshap[39;00m
+[0;32m      6[0m [38;5;66;03m# Convert sample to numeric float32[39;00m
+[1;32m----> 7[0m X_sample [38;5;241m=[39m np[38;5;241m.[39masarray([43mX_sample[49m, dtype[38;5;241m=[39mnp[38;5;241m.[39mfloat32)
+[0;32m      9[0m [38;5;66;03m# Get the underlying XGBoost booster[39;00m
+[0;32m     10[0m booster [38;5;241m=[39m best_xgb_model[38;5;241m.[39mget_booster()
+
+[1;31mNameError[0m: name 'X_sample' is not defined
+"

@@ -1,0 +1,109 @@
+2026-12-29 20:20:10,326 | INFO | SECURECORE PIPELINE STARTED
+2026-12-29 20:20:10,330 | INFO | Project directory: C:\Users\Durgesh\Downloads\Scripts-20261212T150928Z-1-002\Scripts\Babji Srinivasan (Feb - July)\Capstone-Copy1
+2026-12-29 20:20:10,334 | INFO | Total notebooks: 11
+2026-12-29 20:20:10,335 | INFO | 
+EXECUTING NOTEBOOK 1/11: SecureCode_EDA.ipynb
+2026-12-29 20:20:10,338 | INFO | ======================================================================
+2026-12-29 20:20:10,341 | INFO | STARTING: SecureCode_EDA.ipynb
+2026-12-29 20:20:10,341 | INFO | ======================================================================
+2026-12-29 20:20:39,096 | INFO | SUCCESS: SecureCode_EDA.ipynb | Execution time: 28.75 seconds
+2026-12-29 20:20:39,096 | INFO | Executed notebook saved: C:\Users\Durgesh\Downloads\Scripts-20261212T150928Z-1-002\Scripts\Babji Srinivasan (Feb - July)\Capstone-Copy1\Executed_Notebooks\SecureCode_EDA_executed.ipynb
+2026-12-29 20:20:39,096 | INFO | 
+EXECUTING NOTEBOOK 2/11: SecureCore_PreProcessing.ipynb
+2026-12-29 20:20:39,111 | INFO | ======================================================================
+2026-12-29 20:20:39,113 | INFO | STARTING: SecureCore_PreProcessing.ipynb
+2026-12-29 20:20:39,113 | INFO | ======================================================================
+2026-12-29 20:21:05,030 | INFO | SUCCESS: SecureCore_PreProcessing.ipynb | Execution time: 25.91 seconds
+2026-12-29 20:21:05,030 | INFO | Executed notebook saved: C:\Users\Durgesh\Downloads\Scripts-20261212T150928Z-1-002\Scripts\Babji Srinivasan (Feb - July)\Capstone-Copy1\Executed_Notebooks\SecureCore_PreProcessing_executed.ipynb
+2026-12-29 20:21:05,030 | INFO | 
+EXECUTING NOTEBOOK 3/11: SecureCore_FeatureEng.ipynb
+2026-12-29 20:21:05,040 | INFO | ======================================================================
+2026-12-29 20:21:05,041 | INFO | STARTING: SecureCore_FeatureEng.ipynb
+2026-12-29 20:21:05,043 | INFO | ======================================================================
+2026-12-29 20:21:34,607 | INFO | SUCCESS: SecureCore_FeatureEng.ipynb | Execution time: 29.56 seconds
+2026-12-29 20:21:34,607 | INFO | Executed notebook saved: C:\Users\Durgesh\Downloads\Scripts-20261212T150928Z-1-002\Scripts\Babji Srinivasan (Feb - July)\Capstone-Copy1\Executed_Notebooks\SecureCore_FeatureEng_executed.ipynb
+2026-12-29 20:21:34,613 | INFO | 
+EXECUTING NOTEBOOK 4/11: SecureCore_PCA.ipynb
+2026-12-29 20:21:34,614 | INFO | ======================================================================
+2026-12-29 20:21:34,616 | INFO | STARTING: SecureCore_PCA.ipynb
+2026-12-29 20:21:34,617 | INFO | ======================================================================
+2026-12-29 20:21:44,847 | ERROR | FAILED: SecureCore_PCA.ipynb
+Traceback (most recent call last):
+  File "C:\Users\Durgesh\AppData\Local\Temp\ipykernel_21280\3078645699.py", line 173, in run_pipeline
+    result = execute_notebook(
+  File "C:\Users\Durgesh\AppData\Local\Temp\ipykernel_21280\3078645699.py", line 109, in execute_notebook
+    executed_notebook = client.execute()
+  File "E:\Anaconda\envs\ai_env\lib\site-packages\jupyter_core\utils\__init__.py", line 171, in wrapped
+    return _runner_map[name].run(inner)
+  File "E:\Anaconda\envs\ai_env\lib\site-packages\jupyter_core\utils\__init__.py", line 128, in run
+    return fut.result(None)
+  File "E:\Anaconda\envs\ai_env\lib\concurrent\futures\_base.py", line 458, in result
+    return self.__get_result()
+  File "E:\Anaconda\envs\ai_env\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "E:\Anaconda\envs\ai_env\lib\site-packages\nbclient\client.py", line 709, in async_execute
+    await self.async_execute_cell(
+  File "E:\Anaconda\envs\ai_env\lib\site-packages\nbclient\client.py", line 1062, in async_execute_cell
+    await self._check_raise_for_error(cell, cell_index, exec_reply)
+  File "E:\Anaconda\envs\ai_env\lib\site-packages\nbclient\client.py", line 918, in _check_raise_for_error
+    raise CellExecutionError.from_cell_and_msg(cell, exec_reply_content)
+nbclient.exceptions.CellExecutionError: An error occurred while executing the following cell:
+------------------
+#top feature contributing to PC1 and PC2
+top_features = {}
+
+for component in ["PC1", "PC2"]:
+
+    values = loading_matrix.loc[component]
+
+    top_features[component] = (
+        values.abs()
+              .sort_values(ascending=False)
+              .head(10)
+              .index
+    )
+
+    print("\nTop features for", component)
+
+    display(
+        pd.DataFrame({
+            "feature": top_features[component],
+            "loading": values[top_features[component]].values,
+            "absolute_loading": values[
+                top_features[component]
+            ].abs().values
+        })
+    )
+------------------
+
+
+[1;31m---------------------------------------------------------------------------[0m
+[1;31mNameError[0m                                 Traceback (most recent call last)
+Cell [1;32mIn[16], line 6[0m
+[0;32m      2[0m top_features [38;5;241m=[39m {}
+[0;32m      4[0m [38;5;28;01mfor[39;00m component [38;5;129;01min[39;00m [[38;5;124m"[39m[38;5;124mPC1[39m[38;5;124m"[39m, [38;5;124m"[39m[38;5;124mPC2[39m[38;5;124m"[39m]:
+[1;32m----> 6[0m     values [38;5;241m=[39m [43mloading_matrix[49m[38;5;241m.[39mloc[component]
+[0;32m      8[0m     top_features[component] [38;5;241m=[39m (
+[0;32m      9[0m         values[38;5;241m.[39mabs()
+[0;32m     10[0m               [38;5;241m.[39msort_values(ascending[38;5;241m=[39m[38;5;28;01mFalse[39;00m)
+[0;32m     11[0m               [38;5;241m.[39mhead([38;5;241m10[39m)
+[0;32m     12[0m               [38;5;241m.[39mindex
+[0;32m     13[0m     )
+[0;32m     15[0m     [38;5;28mprint[39m([38;5;124m"[39m[38;5;130;01m\n[39;00m[38;5;124mTop features for[39m[38;5;124m"[39m, component)
+
+[1;31mNameError[0m: name 'loading_matrix' is not defined
+
+2026-12-29 20:21:44,952 | ERROR | PIPELINE STOPPED. Fix the failed notebook before continuing.
+2026-12-29 20:21:44,954 | INFO | 
+======================================================================
+2026-12-29 20:21:44,955 | INFO | SECURECORE PIPELINE EXECUTION SUMMARY
+2026-12-29 20:21:44,958 | INFO | ======================================================================
+2026-12-29 20:21:44,960 | INFO | SecureCode_EDA.ipynb | SUCCESS | 28.75 seconds
+2026-12-29 20:21:44,963 | INFO | SecureCore_PreProcessing.ipynb | SUCCESS | 25.91 seconds
+2026-12-29 20:21:44,964 | INFO | SecureCore_FeatureEng.ipynb | SUCCESS | 29.56 seconds
+2026-12-29 20:21:44,966 | INFO | SecureCore_PCA.ipynb | FAILED | None seconds
+2026-12-29 20:21:44,967 | INFO | Successful notebooks: 3
+2026-12-29 20:21:44,967 | INFO | Failed notebooks: 1
+2026-12-29 20:21:44,972 | INFO | Total execution time: 94.62 seconds
+2026-12-29 20:21:44,974 | INFO | Detailed log: C:\Users\Durgesh\Downloads\Scripts-20261212T150928Z-1-002\Scripts\Babji Srinivasan (Feb - July)\Capstone-Copy1\Execution_Logs\pipeline_20261229_202010.log
+2026-12-29 20:21:46,000 | INFO | Summary saved: C:\Users\Durgesh\Downloads\Scripts-20261212T150928Z-1-002\Scripts\Babji Srinivasan (Feb - July)\Capstone-Copy1\Execution_Logs\pipeline_summary_20261229_202010.csv

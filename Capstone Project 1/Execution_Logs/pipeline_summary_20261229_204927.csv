@@ -1,0 +1,78 @@
+notebook,status,execution_seconds,output
+SecureCode_EDA.ipynb,SUCCESS,15.97,C:\Users\Durgesh\Downloads\Scripts-20261212T150928Z-1-002\Scripts\Babji Srinivasan (Feb - July)\Capstone-Copy1\Executed_Notebooks\SecureCode_EDA_executed.ipynb
+SecureCore_PreProcessing.ipynb,SUCCESS,24.11,C:\Users\Durgesh\Downloads\Scripts-20261212T150928Z-1-002\Scripts\Babji Srinivasan (Feb - July)\Capstone-Copy1\Executed_Notebooks\SecureCore_PreProcessing_executed.ipynb
+SecureCore_FeatureEng.ipynb,SUCCESS,29.25,C:\Users\Durgesh\Downloads\Scripts-20261212T150928Z-1-002\Scripts\Babji Srinivasan (Feb - July)\Capstone-Copy1\Executed_Notebooks\SecureCore_FeatureEng_executed.ipynb
+SecureCore_PCA.ipynb,SUCCESS,9.27,C:\Users\Durgesh\Downloads\Scripts-20261212T150928Z-1-002\Scripts\Babji Srinivasan (Feb - July)\Capstone-Copy1\Executed_Notebooks\SecureCore_PCA_executed.ipynb
+SecureCore_Kmeans.ipynb,SUCCESS,136.39,C:\Users\Durgesh\Downloads\Scripts-20261212T150928Z-1-002\Scripts\Babji Srinivasan (Feb - July)\Capstone-Copy1\Executed_Notebooks\SecureCore_Kmeans_executed.ipynb
+SecureCore_isolationForest.ipynb,SUCCESS,18.75,C:\Users\Durgesh\Downloads\Scripts-20261212T150928Z-1-002\Scripts\Babji Srinivasan (Feb - July)\Capstone-Copy1\Executed_Notebooks\SecureCore_isolationForest_executed.ipynb
+SecureCore_XGboost.ipynb,SUCCESS,34.0,C:\Users\Durgesh\Downloads\Scripts-20261212T150928Z-1-002\Scripts\Babji Srinivasan (Feb - July)\Capstone-Copy1\Executed_Notebooks\SecureCore_XGboost_executed.ipynb
+SecureCore_TuneXgBoost.ipynb,SUCCESS,289.73,C:\Users\Durgesh\Downloads\Scripts-20261212T150928Z-1-002\Scripts\Babji Srinivasan (Feb - July)\Capstone-Copy1\Executed_Notebooks\SecureCore_TuneXgBoost_executed.ipynb
+SecureCore_SHAP.ipynb,SUCCESS,11.14,C:\Users\Durgesh\Downloads\Scripts-20261212T150928Z-1-002\Scripts\Babji Srinivasan (Feb - July)\Capstone-Copy1\Executed_Notebooks\SecureCore_SHAP_executed.ipynb
+Feature_EngineeringAudit.ipynb,FAILED,,"An error occurred while executing the following cell:
+------------------
+# Load engineered dataset
+df_fe = pd.read_csv(
+    FEATURE_DIR / ""securecore_engineered_dataset.csv""
+)
+
+print(""Dataset shape:"", df_fe.shape)
+
+# Candidate indicators
+candidate_indicators = [
+    ""privileged_account_flag"",
+    ""mfa_disabled_flag"",
+    ""unusual_location_flag"",
+    ""after_hours_activity_flag"",
+    ""concurrent_login_flag"",
+    ""sensitive_data_accessed"",
+    ""vpn_used"",
+    ""failed_login_without_mfa""
+]
+
+# Select existing columns only
+available_indicators = [
+    col for col in candidate_indicators
+    if col in df_fe.columns
+]
+
+print(""\nAvailable indicators:"")
+print(available_indicators)
+
+# Reconstruct candidate count
+reconstructed_count = (
+    df_fe[available_indicators].sum(axis=1)
+)
+
+# Compare with existing count
+comparison = pd.DataFrame({
+    ""actual_count"": df_fe[""suspicious_indicator_count""],
+    ""reconstructed_count"": reconstructed_count
+})
+
+comparison[""matches""] = (
+    comparison[""actual_count""]
+    == comparison[""reconstructed_count""]
+)
+
+print(
+    ""\nExact match percentage:"",
+    round(comparison[""matches""].mean() * 100, 2),
+    ""%""
+)
+
+display(comparison.loc[~comparison[""matches""]].head(10))
+------------------
+
+
+[1;31m---------------------------------------------------------------------------[0m
+[1;31mNameError[0m                                 Traceback (most recent call last)
+Cell [1;32mIn[2], line 2[0m
+[0;32m      1[0m [38;5;66;03m# Load engineered dataset[39;00m
+[1;32m----> 2[0m df_fe [38;5;241m=[39m [43mpd[49m[38;5;241m.[39mread_csv(
+[0;32m      3[0m     FEATURE_DIR [38;5;241m/[39m [38;5;124m""[39m[38;5;124msecurecore_engineered_dataset.csv[39m[38;5;124m""[39m
+[0;32m      4[0m )
+[0;32m      6[0m [38;5;28mprint[39m([38;5;124m""[39m[38;5;124mDataset shape:[39m[38;5;124m""[39m, df_fe[38;5;241m.[39mshape)
+[0;32m      8[0m [38;5;66;03m# Candidate indicators[39;00m
+
+[1;31mNameError[0m: name 'pd' is not defined
+"

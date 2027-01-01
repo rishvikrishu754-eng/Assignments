@@ -1,0 +1,50 @@
+notebook,status,execution_seconds,output
+SecureCode_EDA.ipynb,SUCCESS,28.75,C:\Users\Durgesh\Downloads\Scripts-20261212T150928Z-1-002\Scripts\Babji Srinivasan (Feb - July)\Capstone-Copy1\Executed_Notebooks\SecureCode_EDA_executed.ipynb
+SecureCore_PreProcessing.ipynb,SUCCESS,25.91,C:\Users\Durgesh\Downloads\Scripts-20261212T150928Z-1-002\Scripts\Babji Srinivasan (Feb - July)\Capstone-Copy1\Executed_Notebooks\SecureCore_PreProcessing_executed.ipynb
+SecureCore_FeatureEng.ipynb,SUCCESS,29.56,C:\Users\Durgesh\Downloads\Scripts-20261212T150928Z-1-002\Scripts\Babji Srinivasan (Feb - July)\Capstone-Copy1\Executed_Notebooks\SecureCore_FeatureEng_executed.ipynb
+SecureCore_PCA.ipynb,FAILED,,"An error occurred while executing the following cell:
+------------------
+#top feature contributing to PC1 and PC2
+top_features = {}
+
+for component in [""PC1"", ""PC2""]:
+
+    values = loading_matrix.loc[component]
+
+    top_features[component] = (
+        values.abs()
+              .sort_values(ascending=False)
+              .head(10)
+              .index
+    )
+
+    print(""\nTop features for"", component)
+
+    display(
+        pd.DataFrame({
+            ""feature"": top_features[component],
+            ""loading"": values[top_features[component]].values,
+            ""absolute_loading"": values[
+                top_features[component]
+            ].abs().values
+        })
+    )
+------------------
+
+
+[1;31m---------------------------------------------------------------------------[0m
+[1;31mNameError[0m                                 Traceback (most recent call last)
+Cell [1;32mIn[16], line 6[0m
+[0;32m      2[0m top_features [38;5;241m=[39m {}
+[0;32m      4[0m [38;5;28;01mfor[39;00m component [38;5;129;01min[39;00m [[38;5;124m""[39m[38;5;124mPC1[39m[38;5;124m""[39m, [38;5;124m""[39m[38;5;124mPC2[39m[38;5;124m""[39m]:
+[1;32m----> 6[0m     values [38;5;241m=[39m [43mloading_matrix[49m[38;5;241m.[39mloc[component]
+[0;32m      8[0m     top_features[component] [38;5;241m=[39m (
+[0;32m      9[0m         values[38;5;241m.[39mabs()
+[0;32m     10[0m               [38;5;241m.[39msort_values(ascending[38;5;241m=[39m[38;5;28;01mFalse[39;00m)
+[0;32m     11[0m               [38;5;241m.[39mhead([38;5;241m10[39m)
+[0;32m     12[0m               [38;5;241m.[39mindex
+[0;32m     13[0m     )
+[0;32m     15[0m     [38;5;28mprint[39m([38;5;124m""[39m[38;5;130;01m\n[39;00m[38;5;124mTop features for[39m[38;5;124m""[39m, component)
+
+[1;31mNameError[0m: name 'loading_matrix' is not defined
+"

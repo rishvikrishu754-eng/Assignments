@@ -1,0 +1,12 @@
+notebook,status,execution_seconds,output
+SecureCode_EDA.ipynb,SUCCESS,17.72,H:\To Be Uploaded to GIT\Capstone Project\Capstone Project 1\Executed_Notebooks\SecureCode_EDA_executed.ipynb
+SecureCore_PreProcessing.ipynb,SUCCESS,22.28,H:\To Be Uploaded to GIT\Capstone Project\Capstone Project 1\Executed_Notebooks\SecureCore_PreProcessing_executed.ipynb
+SecureCore_FeatureEng.ipynb,SUCCESS,27.79,H:\To Be Uploaded to GIT\Capstone Project\Capstone Project 1\Executed_Notebooks\SecureCore_FeatureEng_executed.ipynb
+SecureCore_PCA.ipynb,SUCCESS,9.13,H:\To Be Uploaded to GIT\Capstone Project\Capstone Project 1\Executed_Notebooks\SecureCore_PCA_executed.ipynb
+SecureCore_Kmeans.ipynb,SUCCESS,135.09,H:\To Be Uploaded to GIT\Capstone Project\Capstone Project 1\Executed_Notebooks\SecureCore_Kmeans_executed.ipynb
+SecureCore_isolationForest.ipynb,SUCCESS,20.05,H:\To Be Uploaded to GIT\Capstone Project\Capstone Project 1\Executed_Notebooks\SecureCore_isolationForest_executed.ipynb
+SecureCore_XGboost.ipynb,SUCCESS,39.25,H:\To Be Uploaded to GIT\Capstone Project\Capstone Project 1\Executed_Notebooks\SecureCore_XGboost_executed.ipynb
+SecureCore_TuneXgBoost.ipynb,SUCCESS,285.73,H:\To Be Uploaded to GIT\Capstone Project\Capstone Project 1\Executed_Notebooks\SecureCore_TuneXgBoost_executed.ipynb
+SecureCore_SHAP.ipynb,SUCCESS,20.59,H:\To Be Uploaded to GIT\Capstone Project\Capstone Project 1\Executed_Notebooks\SecureCore_SHAP_executed.ipynb
+Feature_EngineeringAudit.ipynb,SUCCESS,152.49,H:\To Be Uploaded to GIT\Capstone Project\Capstone Project 1\Executed_Notebooks\Feature_EngineeringAudit_executed.ipynb
+SecureCodre_riskScoring.ipynb,SUCCESS,8.6,H:\To Be Uploaded to GIT\Capstone Project\Capstone Project 1\Executed_Notebooks\SecureCodre_riskScoring_executed.ipynb

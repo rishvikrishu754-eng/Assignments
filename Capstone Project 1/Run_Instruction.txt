@@ -1,0 +1,2 @@
+1. Open Jupyter note book and load SecureCore_Pipeline.ipynb file
+2. Run all the cells in sequence

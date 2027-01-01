@@ -1,0 +1,105 @@
+2027-01-01 14:23:05,664 | INFO | SECURECORE PIPELINE STARTED
+2027-01-01 14:23:05,664 | INFO | Project directory: H:\To Be Uploaded to GIT\Capstone Project\Capstone Project 1
+2027-01-01 14:23:05,672 | INFO | Total notebooks: 11
+2027-01-01 14:23:05,679 | INFO | 
+EXECUTING NOTEBOOK 1/11: SecureCode_EDA.ipynb
+2027-01-01 14:23:05,682 | INFO | ======================================================================
+2027-01-01 14:23:05,685 | INFO | STARTING: SecureCode_EDA.ipynb
+2027-01-01 14:23:05,688 | INFO | ======================================================================
+2027-01-01 14:23:23,415 | INFO | SUCCESS: SecureCode_EDA.ipynb | Execution time: 17.72 seconds
+2027-01-01 14:23:23,418 | INFO | Executed notebook saved: H:\To Be Uploaded to GIT\Capstone Project\Capstone Project 1\Executed_Notebooks\SecureCode_EDA_executed.ipynb
+2027-01-01 14:23:23,418 | INFO | 
+EXECUTING NOTEBOOK 2/11: SecureCore_PreProcessing.ipynb
+2027-01-01 14:23:23,427 | INFO | ======================================================================
+2027-01-01 14:23:23,430 | INFO | STARTING: SecureCore_PreProcessing.ipynb
+2027-01-01 14:23:23,432 | INFO | ======================================================================
+2027-01-01 14:23:45,714 | INFO | SUCCESS: SecureCore_PreProcessing.ipynb | Execution time: 22.28 seconds
+2027-01-01 14:23:45,714 | INFO | Executed notebook saved: H:\To Be Uploaded to GIT\Capstone Project\Capstone Project 1\Executed_Notebooks\SecureCore_PreProcessing_executed.ipynb
+2027-01-01 14:23:45,714 | INFO | 
+EXECUTING NOTEBOOK 3/11: SecureCore_FeatureEng.ipynb
+2027-01-01 14:23:45,721 | INFO | ======================================================================
+2027-01-01 14:23:45,723 | INFO | STARTING: SecureCore_FeatureEng.ipynb
+2027-01-01 14:23:45,725 | INFO | ======================================================================
+2027-01-01 14:24:13,518 | INFO | SUCCESS: SecureCore_FeatureEng.ipynb | Execution time: 27.79 seconds
+2027-01-01 14:24:13,518 | INFO | Executed notebook saved: H:\To Be Uploaded to GIT\Capstone Project\Capstone Project 1\Executed_Notebooks\SecureCore_FeatureEng_executed.ipynb
+2027-01-01 14:24:13,518 | INFO | 
+EXECUTING NOTEBOOK 4/11: SecureCore_PCA.ipynb
+2027-01-01 14:24:13,525 | INFO | ======================================================================
+2027-01-01 14:24:13,526 | INFO | STARTING: SecureCore_PCA.ipynb
+2027-01-01 14:24:13,528 | INFO | ======================================================================
+2027-01-01 14:24:22,663 | INFO | SUCCESS: SecureCore_PCA.ipynb | Execution time: 9.13 seconds
+2027-01-01 14:24:22,663 | INFO | Executed notebook saved: H:\To Be Uploaded to GIT\Capstone Project\Capstone Project 1\Executed_Notebooks\SecureCore_PCA_executed.ipynb
+2027-01-01 14:24:22,663 | INFO | 
+EXECUTING NOTEBOOK 5/11: SecureCore_Kmeans.ipynb
+2027-01-01 14:24:22,663 | INFO | ======================================================================
+2027-01-01 14:24:22,669 | INFO | STARTING: SecureCore_Kmeans.ipynb
+2027-01-01 14:24:22,670 | INFO | ======================================================================
+2027-01-01 14:26:37,760 | INFO | SUCCESS: SecureCore_Kmeans.ipynb | Execution time: 135.09 seconds
+2027-01-01 14:26:37,760 | INFO | Executed notebook saved: H:\To Be Uploaded to GIT\Capstone Project\Capstone Project 1\Executed_Notebooks\SecureCore_Kmeans_executed.ipynb
+2027-01-01 14:26:37,760 | INFO | 
+EXECUTING NOTEBOOK 6/11: SecureCore_isolationForest.ipynb
+2027-01-01 14:26:37,771 | INFO | ======================================================================
+2027-01-01 14:26:37,773 | INFO | STARTING: SecureCore_isolationForest.ipynb
+2027-01-01 14:26:37,774 | INFO | ======================================================================
+2027-01-01 14:26:57,824 | INFO | SUCCESS: SecureCore_isolationForest.ipynb | Execution time: 20.05 seconds
+2027-01-01 14:26:57,826 | INFO | Executed notebook saved: H:\To Be Uploaded to GIT\Capstone Project\Capstone Project 1\Executed_Notebooks\SecureCore_isolationForest_executed.ipynb
+2027-01-01 14:26:57,826 | INFO | 
+EXECUTING NOTEBOOK 7/11: SecureCore_XGboost.ipynb
+2027-01-01 14:26:57,829 | INFO | ======================================================================
+2027-01-01 14:26:57,829 | INFO | STARTING: SecureCore_XGboost.ipynb
+2027-01-01 14:26:57,831 | INFO | ======================================================================
+2027-01-01 14:27:37,080 | INFO | SUCCESS: SecureCore_XGboost.ipynb | Execution time: 39.25 seconds
+2027-01-01 14:27:37,080 | INFO | Executed notebook saved: H:\To Be Uploaded to GIT\Capstone Project\Capstone Project 1\Executed_Notebooks\SecureCore_XGboost_executed.ipynb
+2027-01-01 14:27:37,080 | INFO | 
+EXECUTING NOTEBOOK 8/11: SecureCore_TuneXgBoost.ipynb
+2027-01-01 14:27:37,080 | INFO | ======================================================================
+2027-01-01 14:27:37,080 | INFO | STARTING: SecureCore_TuneXgBoost.ipynb
+2027-01-01 14:27:37,096 | INFO | ======================================================================
+2027-01-01 14:32:22,826 | INFO | SUCCESS: SecureCore_TuneXgBoost.ipynb | Execution time: 285.73 seconds
+2027-01-01 14:32:22,826 | INFO | Executed notebook saved: H:\To Be Uploaded to GIT\Capstone Project\Capstone Project 1\Executed_Notebooks\SecureCore_TuneXgBoost_executed.ipynb
+2027-01-01 14:32:22,830 | INFO | 
+EXECUTING NOTEBOOK 9/11: SecureCore_SHAP.ipynb
+2027-01-01 14:32:22,830 | INFO | ======================================================================
+2027-01-01 14:32:22,832 | INFO | STARTING: SecureCore_SHAP.ipynb
+2027-01-01 14:32:22,833 | INFO | ======================================================================
+2027-01-01 14:32:43,421 | INFO | SUCCESS: SecureCore_SHAP.ipynb | Execution time: 20.59 seconds
+2027-01-01 14:32:43,424 | INFO | Executed notebook saved: H:\To Be Uploaded to GIT\Capstone Project\Capstone Project 1\Executed_Notebooks\SecureCore_SHAP_executed.ipynb
+2027-01-01 14:32:43,426 | INFO | 
+EXECUTING NOTEBOOK 10/11: Feature_EngineeringAudit.ipynb
+2027-01-01 14:32:43,427 | INFO | ======================================================================
+2027-01-01 14:32:43,430 | INFO | STARTING: Feature_EngineeringAudit.ipynb
+2027-01-01 14:32:43,433 | INFO | ======================================================================
+2027-01-01 14:35:15,929 | INFO | SUCCESS: Feature_EngineeringAudit.ipynb | Execution time: 152.49 seconds
+2027-01-01 14:35:15,947 | INFO | Executed notebook saved: H:\To Be Uploaded to GIT\Capstone Project\Capstone Project 1\Executed_Notebooks\Feature_EngineeringAudit_executed.ipynb
+2027-01-01 14:35:15,948 | INFO | 
+EXECUTING NOTEBOOK 11/11: SecureCodre_riskScoring.ipynb
+2027-01-01 14:35:15,950 | INFO | ======================================================================
+2027-01-01 14:35:15,950 | INFO | STARTING: SecureCodre_riskScoring.ipynb
+2027-01-01 14:35:15,953 | INFO | ======================================================================
+2027-01-01 14:35:24,553 | INFO | SUCCESS: SecureCodre_riskScoring.ipynb | Execution time: 8.6 seconds
+2027-01-01 14:35:24,553 | INFO | Executed notebook saved: H:\To Be Uploaded to GIT\Capstone Project\Capstone Project 1\Executed_Notebooks\SecureCodre_riskScoring_executed.ipynb
+2027-01-01 14:35:24,553 | INFO | 
+======================================================================
+2027-01-01 14:35:24,567 | INFO | SECURECORE PIPELINE EXECUTION SUMMARY
+2027-01-01 14:35:24,567 | INFO | ======================================================================
+2027-01-01 14:35:24,569 | INFO | SecureCode_EDA.ipynb | SUCCESS | 17.72 seconds
+2027-01-01 14:35:24,572 | INFO | SecureCore_PreProcessing.ipynb | SUCCESS | 22.28 seconds
+2027-01-01 14:35:24,574 | INFO | SecureCore_FeatureEng.ipynb | SUCCESS | 27.79 seconds
+2027-01-01 14:35:24,574 | INFO | SecureCore_PCA.ipynb | SUCCESS | 9.13 seconds
+2027-01-01 14:35:24,576 | INFO | SecureCore_Kmeans.ipynb | SUCCESS | 135.09 seconds
+2027-01-01 14:35:24,578 | INFO | SecureCore_isolationForest.ipynb | SUCCESS | 20.05 seconds
+2027-01-01 14:35:24,579 | INFO | SecureCore_XGboost.ipynb | SUCCESS | 39.25 seconds
+2027-01-01 14:35:24,580 | INFO | SecureCore_TuneXgBoost.ipynb | SUCCESS | 285.73 seconds
+2027-01-01 14:35:24,581 | INFO | SecureCore_SHAP.ipynb | SUCCESS | 20.59 seconds
+2027-01-01 14:35:24,581 | INFO | Feature_EngineeringAudit.ipynb | SUCCESS | 152.49 seconds
+2027-01-01 14:35:24,586 | INFO | SecureCodre_riskScoring.ipynb | SUCCESS | 8.6 seconds
+2027-01-01 14:35:24,599 | INFO | Successful notebooks: 11
+2027-01-01 14:35:24,611 | INFO | Failed notebooks: 0
+2027-01-01 14:35:24,619 | INFO | Total execution time: 738.88 seconds
+2027-01-01 14:35:24,619 | INFO | Detailed log: H:\To Be Uploaded to GIT\Capstone Project\Capstone Project 1\Execution_Logs\pipeline_20270101_142305.log
+2027-01-01 14:35:25,522 | INFO | Summary saved: H:\To Be Uploaded to GIT\Capstone Project\Capstone Project 1\Execution_Logs\pipeline_summary_20270101_142305.csv
+2027-01-01 14:35:25,522 | INFO | ALL NOTEBOOKS EXECUTED SUCCESSFULLY.
+2027-01-01 14:57:50,992 | ERROR | No such comm target registered: jupyter.widget.control
+2027-01-01 14:57:51,007 | WARNING | No such comm: d1a8c31c-87f1-40a7-a215-431a1a27a554
+2027-01-01 20:39:09,843 | ERROR | No such comm target registered: jupyter.widget.control
+2027-01-01 20:39:09,855 | WARNING | No such comm: 9039c991-f120-4efe-a0eb-06379aa6c541
