@@ -1,0 +1,18 @@
+{
+    "best_parameters": {
+        "colsample_bytree": 0.6588966943604333,
+        "gamma": 0.053945713496652226,
+        "learning_rate": 0.016125769388344605,
+        "max_depth": 3,
+        "min_child_weight": 4,
+        "n_estimators": 395,
+        "reg_alpha": 0.3738463468988909,
+        "reg_lambda": 0.18996032713181638,
+        "subsample": 0.8615460827472361
+    },
+    "best_cv_pr_auc": 0.5893693584586143,
+    "selected_threshold": 0.558478593826294,
+    "threshold_selection_reason": "Highest precision with validation recall >= 0.80",
+    "validation_precision": 0.3658138268916712,
+    "validation_recall": 0.8
+}

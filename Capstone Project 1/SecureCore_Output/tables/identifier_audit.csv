@@ -1,0 +1,6 @@
+column,unique_values,unique_percentage,missing_values
+employee_id,48700,97.39999999999999,0
+legacy_event_code,48607,97.214,0
+audit_batch_id,8960,17.919999999999998,0
+security_cluster_id,49,0.098,0
+asset_reference_number,48635,97.27,0

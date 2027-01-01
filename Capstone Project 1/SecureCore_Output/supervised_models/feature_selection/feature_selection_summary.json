@@ -1,0 +1,9 @@
+{
+    "original_feature_count": 77,
+    "selected_feature_count": 75,
+    "removed_features": [
+        "numerical__multi_factor_enabled",
+        "numerical__suspicious_indicator_count"
+    ],
+    "selection_experiment": "D_Both_Removed"
+}

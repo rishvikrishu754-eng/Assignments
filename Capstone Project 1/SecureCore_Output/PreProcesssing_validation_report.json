@@ -1,0 +1,12 @@
+{
+    "cleaned_rows": 50000,
+    "exact_duplicates_remaining": 0,
+    "training_rows": 39980,
+    "testing_rows": 10020,
+    "training_incident_rate": 0.10192596298149074,
+    "testing_incident_rate": 0.09960079840319361,
+    "employee_overlap": 0,
+    "missing_values_train": 0,
+    "missing_values_test": 0,
+    "processed_feature_count": 58
+}

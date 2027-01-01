@@ -1,0 +1,11 @@
+{
+    "model": "Final XGBoost - 75 Features",
+    "risk_score_formula": "Incident Probability * 100",
+    "classification_threshold": 0.5438802242279053,
+    "risk_categories": {
+        "Low": "0-30",
+        "Medium": "Above 30-60",
+        "High": "Above 60-80",
+        "Critical": "Above 80-100"
+    }
+}

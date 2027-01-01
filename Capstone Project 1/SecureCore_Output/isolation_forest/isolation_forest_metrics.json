@@ -1,0 +1,29 @@
+{
+    "original_features": {
+        "Model": "Isolation Forest - Original Features",
+        "Precision": 0.38028169014084506,
+        "Recall": 0.18937875751503006,
+        "F1": 0.2528428093645485,
+        "Average_Precision": 0.2819278561032217,
+        "ROC_AUC": 0.7578194518054064,
+        "Alert_Rate": 0.04960079840319361
+    },
+    "pca_features": {
+        "Model": "Isolation Forest - PCA Features",
+        "Precision": 0.45491803278688525,
+        "Recall": 0.22244488977955912,
+        "F1": 0.29878869448183043,
+        "Average_Precision": 0.3278142354739735,
+        "ROC_AUC": 0.7988854010392764,
+        "Alert_Rate": 0.048702594810379245
+    },
+    "parameters": {
+        "n_estimators": 300,
+        "max_samples": "auto",
+        "contamination": 0.05,
+        "max_features": 1.0,
+        "bootstrap": false,
+        "n_jobs": -1,
+        "random_state": 42
+    }
+}

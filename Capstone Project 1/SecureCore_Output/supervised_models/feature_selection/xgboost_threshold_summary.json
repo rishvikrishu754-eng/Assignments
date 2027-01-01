@@ -1,0 +1,8 @@
+{
+    "selected_threshold": 0.5438802242279053,
+    "minimum_recall_target": 0.8,
+    "oof_precision_at_threshold": 0.34359190556492414,
+    "oof_recall_at_threshold": 0.8,
+    "oof_pr_auc": 0.5949555876277755,
+    "oof_roc_auc": 0.8968614689582172
+}
