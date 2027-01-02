@@ -1,0 +1,11 @@
+Open terminal
+Execute HROnboardingAgent_capstone.ipynb
+
+#Important
+If there is an issue in uploading picture follow below steps
+1. Close Ollama 
+2. run "Set Ollam_Vulcan=0"
+3. Ollama Serve
+
+
+Notebook contains test scenarios as well as lang graph, uncomment those cell to run those
